@@ -6,19 +6,21 @@ This project collects all Gstreamer android tutorials from **[Gstreamer official
 
 🚀**Technical specification**:
 * Gradle distribution and build tool version: **[8.13](https://docs.gradle.org/8.13/release-notes.html)**
+* CMake version: **[3.22.1](https://github.com/Kitware/CMake/releases/tag/v3.22.1)**
 * Gstreamer version: **[gstreamer-1.0-android-universal-1.26.8](https://gstreamer.freedesktop.org/data/pkg/android/1.26.8)**
 
 
 ## Build instruction ⛏
-1. Open this [link](https://gstreamer.freedesktop.org/data/pkg/android/1.26.8) and download the binaries for Gstreamer android 1.26.8
+1. Install CMake version 3.22.1: `Settings` -> `SDK Manager` -> `SDK Tools` -> `CMake`. 
+2. Open this [link](https://gstreamer.freedesktop.org/data/pkg/android/1.26.8) and download the binaries for Gstreamer android 1.26.8
 
 <img src="screenshots/gstreamer-download.png" alt="gstreamer-download">
 
-2. Copy the path to the downloaded Gstreamer root folder and replace the GSTREAMER_ROOT_ANDROID property in jni/Android.mk files in every tutorial module
+3. Copy the path to the downloaded Gstreamer root folder and assign it to `gstAndroidRoot` in [`gradle.properties`](./gradle.properties).
 
 <img src="screenshots/update-makefile.png" alt="gstreamer-download">
 
-3. Now select one from the configurations list and run it!
+4. Now select one from the configurations list and run it!
 
 <img src="screenshots/run.png" alt="run">
 

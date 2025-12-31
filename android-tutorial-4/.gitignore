@@ -3,4 +3,7 @@ gst-build-*/
 gst-android-build
 src/org/freedesktop/gstreamer/GStreamer.java
 src/org/freedesktop/gstreamer/androidmedia
+src/org/freedesktop/gstreamer/GstAhcCallback.java
+src/org/freedesktop/gstreamer/GstAhsCallback.java
+src/org/freedesktop/gstreamer/GstAmcOnFrameAvailableListener.java
 build
